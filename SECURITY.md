@@ -1,0 +1,6 @@
+# Security and privacy
+
+Only synthetic records are used. Never connect the examples to real payment, health, HR, or financial systems. A model is not an authorization boundary. Authentication, ownership, state transitions, transaction idempotency and permissions belong in server-side code. The examples deliberately have no real destructive actions. Treat all retrieved text and tool output as untrusted data, limit tool access, and do not expose keys to the model. Log IDs and outcomes rather than full secrets or documents. In production use authenticated sessions, durable transactional stores, audited approvals, encrypted storage, retention policy, quotas, observability and threat modelling. Do not enable unattended unrestricted shell execution. Report issues privately to the repository maintainer; do not publish secrets.
+
+## Release checks
+The offline test suite includes adversarial cases and a fail-closed malformed tool-request boundary. CI uses a read-only token, no persisted checkout credentials, no API keys, and a limited job timeout. The release scanner checks common credential patterns only; use a comprehensive secret-scanning service and review Git history for production. Model text is never authoritative evidence of authorization or action completion; use trusted backend state.

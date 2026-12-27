@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "learning-catalog": {
+      "command": "python",
+      "args": ["-m", "examples.mcp_server"]
+    }
+  }
+}

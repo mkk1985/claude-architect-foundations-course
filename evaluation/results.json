@@ -1,0 +1,212 @@
+{
+  "blueprint_version": "1.1 (November 2026)",
+  "coverage": [
+    {
+      "domain": 1,
+      "weight": 27,
+      "covered": 7,
+      "total": 7,
+      "objectives": [
+        {
+          "id": "D1.1",
+          "covered": true,
+          "missing_artifacts": []
+        },
+        {
+          "id": "D1.2",
+          "covered": true,
+          "missing_artifacts": []
+        },
+        {
+          "id": "D1.3",
+          "covered": true,
+          "missing_artifacts": []
+        },
+        {
+          "id": "D1.4",
+          "covered": true,
+          "missing_artifacts": []
+        },
+        {
+          "id": "D1.5",
+          "covered": true,
+          "missing_artifacts": []
+        },
+        {
+          "id": "D1.6",
+          "covered": true,
+          "missing_artifacts": []
+        },
+        {
+          "id": "D1.7",
+          "covered": true,
+          "missing_artifacts": []
+        }
+      ]
+    },
+    {
+      "domain": 2,
+      "weight": 18,
+      "covered": 5,
+      "total": 5,
+      "objectives": [
+        {
+          "id": "D2.1",
+          "covered": true,
+          "missing_artifacts": []
+        },
+        {
+          "id": "D2.2",
+          "covered": true,
+          "missing_artifacts": []
+        },
+        {
+          "id": "D2.3",
+          "covered": true,
+          "missing_artifacts": []
+        },
+        {
+          "id": "D2.4",
+          "covered": true,
+          "missing_artifacts": []
+        },
+        {
+          "id": "D2.5",
+          "covered": true,
+          "missing_artifacts": []
+        }
+      ]
+    },
+    {
+      "domain": 3,
+      "weight": 20,
+      "covered": 6,
+      "total": 6,
+      "objectives": [
+        {
+          "id": "D3.1",
+          "covered": true,
+          "missing_artifacts": []
+        },
+        {
+          "id": "D3.2",
+          "covered": true,
+          "missing_artifacts": []
+        },
+        {
+          "id": "D3.3",
+          "covered": true,
+          "missing_artifacts": []
+        },
+        {
+          "id": "D3.4",
+          "covered": true,
+          "missing_artifacts": []
+        },
+        {
+          "id": "D3.5",
+          "covered": true,
+          "missing_artifacts": []
+        },
+        {
+          "id": "D3.6",
+          "covered": true,
+          "missing_artifacts": []
+        }
+      ]
+    },
+    {
+      "domain": 4,
+      "weight": 20,
+      "covered": 6,
+      "total": 6,
+      "objectives": [
+        {
+          "id": "D4.1",
+          "covered": true,
+          "missing_artifacts": []
+        },
+        {
+          "id": "D4.2",
+          "covered": true,
+          "missing_artifacts": []
+        },
+        {
+          "id": "D4.3",
+          "covered": true,
+          "missing_artifacts": []
+        },
+        {
+          "id": "D4.4",
+          "covered": true,
+          "missing_artifacts": []
+        },
+        {
+          "id": "D4.5",
+          "covered": true,
+          "missing_artifacts": []
+        },
+        {
+          "id": "D4.6",
+          "covered": true,
+          "missing_artifacts": []
+        }
+      ]
+    },
+    {
+      "domain": 5,
+      "weight": 15,
+      "covered": 6,
+      "total": 6,
+      "objectives": [
+        {
+          "id": "D5.1",
+          "covered": true,
+          "missing_artifacts": []
+        },
+        {
+          "id": "D5.2",
+          "covered": true,
+          "missing_artifacts": []
+        },
+        {
+          "id": "D5.3",
+          "covered": true,
+          "missing_artifacts": []
+        },
+        {
+          "id": "D5.4",
+          "covered": true,
+          "missing_artifacts": []
+        },
+        {
+          "id": "D5.5",
+          "covered": true,
+          "missing_artifacts": []
+        },
+        {
+          "id": "D5.6",
+          "covered": true,
+          "missing_artifacts": []
+        }
+      ]
+    }
+  ],
+  "weighted_structural_coverage_percent": 100.0,
+  "missing_relative_links": [],
+  "offline_tests": {
+    "passed": true,
+    "output": "test_budget (test_course.TestAgent.test_budget) ... ok\ntest_credit_policy (test_course.TestAgent.test_credit_policy) ... ok\ntest_duplicate (test_course.TestAgent.test_duplicate) ... ok\ntest_invalid (test_course.TestAgent.test_invalid) ... ok\ntest_loop (test_course.TestAgent.test_loop) ... ok\ntest_ownership (test_course.TestAgent.test_ownership) ... ok\ntest_parallel_ids (test_course.TestAgent.test_parallel_ids) ... ok\ntest_truncated (test_course.TestAgent.test_truncated) ... ok\ntest_verify_required (test_course.TestAgent.test_verify_required) ... ok\ntest_failure (test_course.TestExtraction.test_failure) ... ok\ntest_hallucination (test_course.TestExtraction.test_hallucination) ... ok\ntest_missing (test_course.TestExtraction.test_missing) ... ok\ntest_nan (test_course.TestExtraction.test_nan) ... ok\ntest_repair (test_course.TestExtraction.test_repair) ... ok\ntest_valid (test_course.TestExtraction.test_valid) ... ok\ntest_auto (test_course.TestReliability.test_auto) ... ok\ntest_human (test_course.TestReliability.test_human) ... ok\ntest_nonretry (test_course.TestReliability.test_nonretry) ... ok\ntest_partial (test_course.TestReliability.test_partial) ... ok\ntest_retry (test_course.TestReliability.test_retry) ... ok\ntest_review_dedupe (test_course.TestReliability.test_review_dedupe) ... ok\ntest_segments (test_course.TestReliability.test_segments) ... ok\ntest_trim (test_course.TestReliability.test_trim) ... ok\ntest_argument_injection_denied (test_guardrails.TestGuardrails.test_argument_injection_denied) ... ok\ntest_duplicate_tool_id_rejected_before_write (test_guardrails.TestGuardrails.test_duplicate_tool_id_rejected_before_write) ... ok\ntest_identity_from_source_not_tool_argument (test_guardrails.TestGuardrails.test_identity_from_source_not_tool_argument) ... ok\ntest_inconsistent_end_turn (test_guardrails.TestGuardrails.test_inconsistent_end_turn) ... ok\ntest_invalid_decimal (test_guardrails.TestGuardrails.test_invalid_decimal) ... ok\ntest_malformed_batch_rejected_before_write (test_guardrails.TestGuardrails.test_malformed_batch_rejected_before_write) ... ok\ntest_malformed_response (test_guardrails.TestGuardrails.test_malformed_response) ... ok\ntest_max_budget_circuit_breaker (test_guardrails.TestGuardrails.test_max_budget_circuit_breaker) ... ok\ntest_no_tool_calls (test_guardrails.TestGuardrails.test_no_tool_calls) ... ok\ntest_policy_gap_overrides_confidence (test_guardrails.TestGuardrails.test_policy_gap_overrides_confidence) ... ok\ntest_unknown_write_tool_denied (test_guardrails.TestGuardrails.test_unknown_write_tool_denied) ... ok\ntest_unsupported_claim_review (test_guardrails.TestGuardrails.test_unsupported_claim_review) ... ok\n\n----------------------------------------------------------------------\nRan 35 tests in 0.011s\n\nOK"
+  },
+  "offline_demo": {
+    "passed": true,
+    "output": "1. AGENT: Training simulation: credit recorded.\n2. RESEARCH:\n- Target 40% [Synthetic policy; 2026-01-01] Evidence: Target 40%\n- Actual 32% [Synthetic report; 2026-06-01] Evidence: Actual 32%\n3. EXTRACTION: {'status': 'validated', 'record': {'receipt_id': 'R-19', 'currency': 'USD', 'currency_detail': None, 'total': '25.00', 'evidence': 'USD 25.00'}}\n4. REVIEW: human\n5. METRICS: {('receipt', 'total'): {'n': 1, 'accuracy': 1.0}}\n6. CODE REVIEW: []"
+  },
+  "release_guardrails": {
+    "passed": true,
+    "output": "Release guardrails passed: credential-pattern and unsafe-config checks"
+  },
+  "live_sdk_mcp_api_verification": "NOT RUN - requires credentials, optional packages, approved runtime",
+  "human_pedagogy_review": "NOT RUN - requires independent learner and technical reviewer",
+  "passed_mechanical_checks": true
+}

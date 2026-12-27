@@ -1,0 +1,2 @@
+# Contributing
+Use synthetic fixtures, original learning examples, and accurate documentation. Run `python -m unittest discover -s tests -v` before changes. Explain which domain your contribution supports. Avoid exam recollections, leaked questions, API credentials and proprietary customer artifacts. Review licensing before adding third-party content. Submit a focused pull request with reproducible steps.

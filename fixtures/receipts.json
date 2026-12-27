@@ -1,0 +1,5 @@
+[
+  {"id":"R-19","text":"Receipt R-19: total USD 25.00","expected_total":"25.00"},
+  {"id":"R-20","text":"Receipt R-20: currency INR, total not printed","expected_total":null},
+  {"id":"R-21","text":"Receipt R-21: Total EUR 19.00","expected_total":"19.00"}
+]

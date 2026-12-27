@@ -1,0 +1,271 @@
+{
+  "guide_version": "1.1 (November 2026)",
+  "domains": [
+    {
+      "number": 1,
+      "weight": 27,
+      "lesson": "course/01-agent-architecture.md",
+      "objectives": [
+        {
+          "id": "D1.1",
+          "topic": "Agent loop lifecycle",
+          "artifacts": [
+            "src/agent.py",
+            "examples/live_messages.py",
+            "tests/test_course.py"
+          ]
+        },
+        {
+          "id": "D1.2",
+          "topic": "Coordinator and specialist orchestration",
+          "artifacts": [
+            "src/research.py",
+            "examples/demo.py"
+          ]
+        },
+        {
+          "id": "D1.3",
+          "topic": "Agent delegation and explicit task context",
+          "artifacts": [
+            "examples/live_sdk.py",
+            "src/research.py"
+          ]
+        },
+        {
+          "id": "D1.4",
+          "topic": "Policy gates and handoff",
+          "artifacts": [
+            "src/agent.py",
+            "tests/test_course.py"
+          ]
+        },
+        {
+          "id": "D1.5",
+          "topic": "Hook interception and normalization",
+          "artifacts": [
+            "examples/sdk_hook.py"
+          ]
+        },
+        {
+          "id": "D1.6",
+          "topic": "Task decomposition",
+          "artifacts": [
+            "src/review.py",
+            "projects/README.md"
+          ]
+        },
+        {
+          "id": "D1.7",
+          "topic": "Resume, fork and persisted state",
+          "artifacts": [
+            "src/research.py"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "weight": 18,
+      "lesson": "course/02-tools-mcp.md",
+      "objectives": [
+        {
+          "id": "D2.1",
+          "topic": "Tool interfaces and descriptions",
+          "artifacts": [
+            "src/agent.py",
+            "examples/mcp_server.py"
+          ]
+        },
+        {
+          "id": "D2.2",
+          "topic": "Error categories and recovery",
+          "artifacts": [
+            "src/agent.py",
+            "src/reliability.py",
+            "tests/test_course.py"
+          ]
+        },
+        {
+          "id": "D2.3",
+          "topic": "Tool scoping and selection",
+          "artifacts": [
+            "examples/live_sdk.py",
+            "examples/live_extraction.py"
+          ]
+        },
+        {
+          "id": "D2.4",
+          "topic": "MCP servers and configuration",
+          "artifacts": [
+            "examples/mcp_server.py",
+            ".mcp.json.example"
+          ]
+        },
+        {
+          "id": "D2.5",
+          "topic": "Built-in code tools",
+          "artifacts": [
+            ".claude/skills/review-diff/SKILL.md"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "weight": 20,
+      "lesson": "course/03-claude-code.md",
+      "objectives": [
+        {
+          "id": "D3.1",
+          "topic": "Instruction organization",
+          "artifacts": [
+            "CLAUDE.md"
+          ]
+        },
+        {
+          "id": "D3.2",
+          "topic": "Commands and skills",
+          "artifacts": [
+            ".claude/skills/review-diff/SKILL.md"
+          ]
+        },
+        {
+          "id": "D3.3",
+          "topic": "Path-specific rules",
+          "artifacts": [
+            ".claude/rules/tests.md"
+          ]
+        },
+        {
+          "id": "D3.4",
+          "topic": "Plan vs execution",
+          "artifacts": [
+            "projects/README.md"
+          ]
+        },
+        {
+          "id": "D3.5",
+          "topic": "Iterative refinement",
+          "artifacts": [
+            "tests/test_course.py",
+            "projects/README.md"
+          ]
+        },
+        {
+          "id": "D3.6",
+          "topic": "CI/CD review",
+          "artifacts": [
+            ".github/workflows/offline-tests.yml",
+            "src/review.py"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "weight": 20,
+      "lesson": "course/04-prompting.md",
+      "objectives": [
+        {
+          "id": "D4.1",
+          "topic": "Explicit review criteria",
+          "artifacts": [
+            ".claude/skills/review-diff/SKILL.md"
+          ]
+        },
+        {
+          "id": "D4.2",
+          "topic": "Few-shot examples",
+          "artifacts": [
+            "fixtures/receipts.json"
+          ]
+        },
+        {
+          "id": "D4.3",
+          "topic": "Schema-controlled extraction",
+          "artifacts": [
+            "src/extract.py",
+            "examples/live_extraction.py"
+          ]
+        },
+        {
+          "id": "D4.4",
+          "topic": "Validation and retries",
+          "artifacts": [
+            "src/extract.py",
+            "tests/test_course.py"
+          ]
+        },
+        {
+          "id": "D4.5",
+          "topic": "Batch strategy",
+          "artifacts": [
+            "examples/live_batch.py"
+          ]
+        },
+        {
+          "id": "D4.6",
+          "topic": "Independent and multi-pass review",
+          "artifacts": [
+            "src/review.py",
+            "tests/test_course.py"
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "weight": 15,
+      "lesson": "course/05-reliability.md",
+      "objectives": [
+        {
+          "id": "D5.1",
+          "topic": "Context facts and constraints",
+          "artifacts": [
+            "src/reliability.py",
+            "tests/test_course.py"
+          ]
+        },
+        {
+          "id": "D5.2",
+          "topic": "Escalation and ambiguity",
+          "artifacts": [
+            "src/agent.py",
+            "src/reliability.py"
+          ]
+        },
+        {
+          "id": "D5.3",
+          "topic": "Multi-agent error propagation",
+          "artifacts": [
+            "src/research.py",
+            "tests/test_course.py"
+          ]
+        },
+        {
+          "id": "D5.4",
+          "topic": "Large codebase context",
+          "artifacts": [
+            ".claude/agents/course-reviewer.md"
+          ]
+        },
+        {
+          "id": "D5.5",
+          "topic": "Human review and confidence calibration",
+          "artifacts": [
+            "src/reliability.py",
+            "tests/test_course.py"
+          ]
+        },
+        {
+          "id": "D5.6",
+          "topic": "Provenance and uncertainty",
+          "artifacts": [
+            "src/research.py",
+            "tests/test_course.py"
+          ]
+        }
+      ]
+    }
+  ]
+}
